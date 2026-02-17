@@ -1,0 +1,47 @@
+<!DOCTYPE html><html>
+<head>
+<meta charset="UTF-8">
+<title>TBoy Roblox Key System</title><style>
+body{
+    background:#0a0a0a;
+    color:white;
+    text-align:center;
+    font-family:sans-serif;
+    margin-top:120px;
+}
+
+.box{
+    background:#151515;
+    padding:40px;
+    border-radius:20px;
+    display:inline-block;
+    box-shadow:0 0 30px red;
+}
+
+button{
+    padding:15px 40px;
+    font-size:20px;
+    border:none;
+    border-radius:12px;
+    background:red;
+    color:white;
+    cursor:pointer;
+}
+
+.key{
+    margin-top:20px;
+    font-size:26px;
+    color:#00ffcc;
+}
+</style></head><body><div class="box">
+<h1>🔑 TBoy Roblox Key System</h1>
+<p>Bấm nút để lấy key cho script</p><button onclick="getKey()">GET KEY</button>
+
+<div class="key" id="showKey"></div>
+</div><script>
+function getKey(){
+    let key = "TBoy123";   // giống key trong script của bạn
+    document.getElementById("showKey").innerText = "KEY CỦA BẠN: " + key;
+}
+</script></body>
+</html>
